@@ -70,7 +70,7 @@ Found a bug or have an idea? [**Open an issue**](../../issues). Screenshots and 
  
 <br /><br />
  
-Made with ❤️ by **YOUR NAME**
+Made with ❤️ by **YASIR ALEE**
  
 </div>
  
